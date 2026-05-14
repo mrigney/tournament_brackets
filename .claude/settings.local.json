@@ -5,7 +5,13 @@
       "PowerShell(npm --version)",
       "PowerShell(npx --version)",
       "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); node --version; npm --version; npx --version)",
-      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); New-Item -ItemType Directory -Path \"reference\" -Force | Out-Null; Move-Item example_bracket.png reference\\\\ ; Get-ChildItem)"
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); New-Item -ItemType Directory -Path \"reference\" -Force | Out-Null; Move-Item example_bracket.png reference\\\\ ; Get-ChildItem)",
+      "Bash(sleep 6; tail -40 \"/c/Users/MATTRI~1/AppData/Local/Temp/claude/c--Users-Matt-Rigney-Documents-codingProjects-tournament-brackets/95b0fffe-fce0-40d4-a8d4-c5e432784411/tasks/b43xxpdf3.output\")",
+      "Read(//c/Users/MATTRI~1/AppData/Local/Temp/claude/c--Users-Matt-Rigney-Documents-codingProjects-tournament-brackets/95b0fffe-fce0-40d4-a8d4-c5e432784411/tasks/**)",
+      "Bash(grep -rIl \"Unhandled\" \"/c/Users/Matt Rigney/AppData/Roaming/Code/logs/\" 2>/dev/null | head -10)",
+      "Read(//c/Users/Matt Rigney/AppData/Roaming/Code/logs//**)",
+      "Bash(find \"/c/Users/Matt Rigney/.vscode/extensions\" -name \"anthropic.claude-code*\" -type d 2>/dev/null | head -3)",
+      "Read(//c/Users/Matt Rigney/.vscode/extensions/**)"
     ]
   }
 }
